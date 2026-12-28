@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A pocket calculator: a display with a number in it, and three rows of keys. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#0E2B2E" android:pathData="M42,31h26a6,6 0,0 1,6 6v38a6,6 0,0 1,-6 6h-26a6,6 0,0 1,-6 -6v-38a6,6 0,0 1,6 -6z" />
+    <path android:pathData="M41,28h26a6,6 0,0 1,6 6v38a6,6 0,0 1,-6 6h-26a6,6 0,0 1,-6 -6v-38a6,6 0,0 1,6 -6z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="36" android:startY="28" android:endX="72" android:endY="78">
+                <item android:offset="0" android:color="#FFF4FBF3" />
+                <item android:offset="1" android:color="#FFBFE3D6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#17474C" android:pathData="M42,33h24a2.5,2.5 0,0 1,2.5 2.5v8a2.5,2.5 0,0 1,-2.5 2.5h-24a2.5,2.5 0,0 1,-2.5 -2.5v-8a2.5,2.5 0,0 1,2.5 -2.5z" />
+    <path android:strokeColor="#FFD27A" android:strokeWidth="2.2" android:strokeLineCap="round" android:pathData="M56.5,39.5h8M60.5,35.8v7.4" />
+    <path android:fillColor="#2F6F73" android:pathData="M39.5,51h7v6h-7zM50.5,51h7v6h-7zM39.5,60h7v6h-7zM50.5,60h7v6h-7zM39.5,69h7v5h-7zM50.5,69h7v5h-7z" />
+    <path android:fillColor="#F2A541" android:pathData="M61.5,51h7v6h-7z" />
+    <path android:fillColor="#E4573D" android:pathData="M61.5,60h7v14h-7z" />
+</vector>

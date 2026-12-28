@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora</string>
+
+    <string name="key_point">vírgula</string>
+    <string name="key_add">mais</string>
+    <string name="key_subtract">menos</string>
+    <string name="key_multiply">vezes</string>
+    <string name="key_divide">dividido por</string>
+    <string name="key_power">elevado a</string>
+    <string name="key_open">abre parêntese</string>
+    <string name="key_close">fecha parêntese</string>
+    <string name="key_parentheses">parêntese</string>
+    <string name="key_percent">por cento</string>
+    <string name="key_factorial">fatorial</string>
+    <string name="key_square">ao quadrado</string>
+    <string name="key_root">raiz quadrada de</string>
+    <string name="key_pi">pi</string>
+    <string name="key_e">número de Euler</string>
+    <string name="key_sin">seno</string>
+    <string name="key_cos">cosseno</string>
+    <string name="key_tan">tangente</string>
+    <string name="key_asin">seno inverso</string>
+    <string name="key_acos">cosseno inverso</string>
+    <string name="key_atan">tangente inversa</string>
+    <string name="key_ln">logaritmo natural</string>
+    <string name="key_log">logaritmo</string>
+    <string name="key_exp">e elevado a</string>
+    <string name="key_ten">dez elevado a</string>
+    <string name="key_inverse">Funções inversas</string>
+    <string name="key_equals">igual</string>
+    <string name="key_erase">Apagar</string>
+    <string name="key_clear">Limpar</string>
+    <string name="key_more">Mais funções</string>
+    <string name="key_fewer">Menos funções</string>
+    <string name="key_memory_store">Guardar na memória</string>
+    <string name="key_memory_recall">Inserir a memória</string>
+    <string name="key_memory_add">Somar à memória</string>
+    <string name="key_memory_subtract">Subtrair da memória</string>
+
+    <string name="degrees">GRAU</string>
+    <string name="radians">RAD</string>
+    <string name="degrees_spoken">Graus</string>
+    <string name="radians_spoken">Radianos</string>
+
+    <string name="empty_formula">Nada digitado ainda</string>
+    <string name="cursor_start">Mover o cursor para o início</string>
+    <string name="cursor_end">Mover o cursor para o fim</string>
+    <string name="calculating">Calculando…</string>
+
+    <string name="failure_syntax">Esta fórmula não está completa</string>
+    <string name="failure_zero">Não dá para dividir por 0</string>
+    <string name="failure_undefined">Esse número não existe</string>
+    <string name="failure_long">Está demorando demais. O número pode ser infinito.</string>
+    <string name="failure_large">Este número tem dígitos demais</string>
+    <string name="failure_range">Isto é grande ou pequeno demais para calcular</string>
+    <string name="take_longer">Esperar mais</string>
+
+    <string name="decimals_shown">Casas decimais %1$d a %2$d</string>
+    <string name="digits_shown">Dígitos %1$d a %2$d</string>
+
+    <string name="copy">Copiar</string>
+    <string name="copy_formula">Copiar a fórmula</string>
+    <string name="copy_result">Copiar o resultado</string>
+    <string name="paste">Colar</string>
+    <string name="not_a_formula">Não há nada para calcular na área de transferência</string>
+    <string name="all_digits">Todos os dígitos</string>
+    <string name="as_fraction">Como fração</string>
+    <string name="exact">Este é o número exato.</string>
+    <string name="first_decimals">As primeiras %1$d casas decimais. O número continua.</string>
+    <string name="memory">Memória</string>
+    <string name="insert_memory">Inserir</string>
+    <string name="forget_memory">Limpar a memória</string>
+
+    <string name="more_options">Mais opções</string>
+    <string name="back">Voltar</string>
+    <string name="close">Fechar</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="history">Histórico</string>
+    <string name="history_empty">O que você calcular aparece aqui</string>
+    <string name="use_result">Inserir o resultado</string>
+    <string name="use_formula">Editar a fórmula</string>
+    <string name="delete">Excluir</string>
+    <string name="deleted">Cálculo excluído</string>
+    <string name="undo">Desfazer</string>
+    <string name="clear_history">Limpar o histórico</string>
+    <string name="clear_history_question">Todos os cálculos do histórico serão excluídos. Não dá para desfazer.</string>
+
+    <string name="settings">Configurações</string>
+    <string name="settings_general">Geral</string>
+    <string name="settings_vibrate">Vibrar ao tocar nas teclas</string>
+    <string name="settings_vibrate_detail">Se o telefone permitir vibração ao toque</string>
+    <string name="settings_history">Manter um histórico</string>
+    <string name="settings_history_detail">Só neste telefone</string>
+    <string name="about">Sobre</string>
+    <string name="version">Versão %1$s</string>
+    <string name="licences">Licenças</string>
+    <string name="licences_detail">Do que este app é feito</string>
+</resources>
