@@ -33,6 +33,8 @@ object Reading {
      */
     fun formula(text: String, notation: Notation? = null): Formula? {
         val source = text.trim().removeSuffix("=").removePrefix("=").lowercase().filterNot { it.isWhitespace() || it in IGNORED }
+        // Not a product: Escale's search answers these itself
+        if (HEXADECIMAL.matchesAt(source, 0)) return null
         val items = mutableListOf<Item>()
         var at = 0
         while (at < source.length) {
@@ -92,5 +94,6 @@ object Reading {
     /** Digits with marks between them, and a power of ten: "1.5e-3", but not the e of "2e" or "2e^2". */
     private val NUMBER = Regex("([.,]?[0-9]+(?:[.,][0-9]+)*[.,]?)(?:e([+\\-−]?[0-9]+))?")
     private val GROUPED = Regex("[0-9]{1,3}(?:([.,])[0-9]{3})(?:\\1[0-9]{3})*")
+    private val HEXADECIMAL = Regex("0x[0-9a-f]")
     private const val IGNORED = "'\u00A0\u202F\u2009\u200E\u200F_"
 }

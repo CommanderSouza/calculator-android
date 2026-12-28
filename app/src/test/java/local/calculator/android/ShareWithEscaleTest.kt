@@ -46,7 +46,7 @@ class ShareWithEscaleTest {
 
     @Test
     fun nothingToCalculate() {
-        for (query in listOf("", "12", "hello", "1/0", "2+", "c++")) {
+        for (query in listOf("", "12", "hello", "1/0", "2+", "c++", "0x10", "0b11", "077")) {
             assertTrue(query, ask(query).getBoolean("ready"))
             assertNull(query, ask(query).getString("result"))
         }
