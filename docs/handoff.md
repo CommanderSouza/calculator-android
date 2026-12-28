@@ -8,7 +8,7 @@ Asked for: a calculator like LineageOS's, as an app of its own with Escale's loo
 
 ## Before it can be used
 
-1. Review, and make `main` from the branch.
+1. Review, make `main` from the branch, and make it the default branch on GitHub, which took the first one it got.
 2. Make the release key: `~/.secrets/calculator-android.jks` with the alias `calculator`, and `calculator-android.pass`. The SHA-256
    of its certificate goes into `CompanionApp.Calculator` in Escale, which has zeros there now.
 3. Make the Disroot and Codeberg repositories, if `tools/release.fish` is to publish there. It is Echoppe's, with the names changed.
