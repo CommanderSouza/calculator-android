@@ -55,9 +55,18 @@ Asked for: a calculator like LineageOS's, as an app of its own with Escale's loo
 provider and every screen with Robolectric. The pictures (`app/src/test/screenshots`) were looked at in light and dark, square and
 round, in landscape, and in Portuguese with large text. The release build is made without an error (2.4 MB, unsigned).
 
+## Test build 1, 2026-12-31
+
+He asked for APKs to try: `calculator-test-1.apk`, the debug build `local.calculator.android.debug` with Android's debug mode off, as that makes an app slow, signed with a key made for the test (`adb run-as` needs a normal debug build,
+and one signed with another key goes on only after this one is removed). It follows **the Escale he has
+at home**, 0.27.0: `EscaleTheme.kt` is the copy of Camera and Files, in which a debug app asks the Escale that is the home screen. A release asks as before; take it into Escale's reference copy, or drop it here.
+That Escale knows nothing of this app yet, so its widgets and search wait for `duet/companions`. All tests of the app passed again.
+
+Started for the first time, on an emulator (Android 16, x86-64, very slow). It starts, and the keys and a division work.
+
 ## Never tried
 
-**Nothing ran on a phone or an emulator.** Most doubtful, the first ones first:
+**Nothing ran on a phone**, and on an emulator only what stands above. Most doubtful, the first ones first:
 
 1. Escale and Calculator together: the theme, the search, the tap.
 2. The minified release running. It was built, never started.
